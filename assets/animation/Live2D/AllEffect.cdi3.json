@@ -1,0 +1,84 @@
+{
+	"Version": 3,
+	"Parameters": [
+		{
+			"Id": "ParamAngleX",
+			"GroupId": "",
+			"Name": "角度 X"
+		},
+		{
+			"Id": "ParamAngleY",
+			"GroupId": "",
+			"Name": "角度 Y"
+		},
+		{
+			"Id": "ParamAngleZ",
+			"GroupId": "",
+			"Name": "角度 Z"
+		},
+		{
+			"Id": "ParamEyeLOpen",
+			"GroupId": "",
+			"Name": "出現_ハート"
+		},
+		{
+			"Id": "ParamEyeLOpen2",
+			"GroupId": "",
+			"Name": "出現_ビックリ"
+		},
+		{
+			"Id": "ParamEyeLOpen3",
+			"GroupId": "",
+			"Name": "出現_がっかり"
+		},
+		{
+			"Id": "ParamEyeLSmile",
+			"GroupId": "",
+			"Name": "スクスト"
+		},
+		{
+			"Id": "Param",
+			"GroupId": "",
+			"Name": "ドキドキ"
+		},
+		{
+			"Id": "Param2",
+			"GroupId": "",
+			"Name": "移動_X"
+		},
+		{
+			"Id": "Param3",
+			"GroupId": "",
+			"Name": "移動_Y"
+		}
+	],
+	"ParameterGroups": [],
+	"Parts": [
+		{
+			"Id": "Part2",
+			"Name": "Exclamation"
+		},
+		{
+			"Id": "Part",
+			"Name": "Heart"
+		},
+		{
+			"Id": "Part3",
+			"Name": "Bubble"
+		},
+		{
+			"Id": "Part5",
+			"Name": "Other"
+		},
+		{
+			"Id": "Part4",
+			"Name": "Feeldown"
+		}
+	],
+	"CombinedParameters": [
+		[
+			"Param2",
+			"Param3"
+		]
+	]
+}

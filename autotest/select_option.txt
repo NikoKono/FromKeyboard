@@ -1,0 +1,20 @@
+wait 180
+press DOWN
+wait 30
+press RETURN
+wait 90
+press RETURN
+wait 150
+shot 60_select
+press RSHIFT
+wait 30
+shot 61_select_option
+press RSHIFT
+wait 30
+press LEFT
+wait 90
+shot 62_select_moved
+press RSHIFT
+wait 30
+shot 63_select_moved_option
+quit

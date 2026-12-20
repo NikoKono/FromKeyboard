@@ -1,0 +1,44 @@
+# Live2D のポーズ：感情ごと（すべての会話シーンで共通）
+# コアのセリフは主な感情の [EMOTION 〇〇]、感情が無いセリフ・コア以外の話者は [NEUTRAL] を使う
+# （台本ごとの save/〇〇_live2d.txt に [LINE 番号] があれば、そのセリフはそちらが優先）
+# adjust=ID,set（固定）か add（加算）,値
+
+[NEUTRAL]
+motion=Happy_Find
+speed=1.12
+layer=ArtMesh7,hide
+layer=ArtMesh8,hide
+
+[EMOTION HAPPY]
+motion=Happy_Find
+speed=0.89
+
+[EMOTION IMPATIENCE]
+motion=Anxiety
+speed=0.57
+
+[EMOTION SAD]
+motion=Anxiety
+speed=0.37
+adjust=ParamMouthForm,set,-1
+
+[EMOTION ANGRY]
+motion=
+speed=1
+
+[EMOTION FRUSTRATED]
+motion=
+speed=1
+
+[EMOTION WORRIED]
+motion=Amazed
+speed=1
+
+[EMOTION LONELY]
+motion=
+speed=1
+
+[EMOTION SULKY]
+motion=Amazed
+speed=1
+

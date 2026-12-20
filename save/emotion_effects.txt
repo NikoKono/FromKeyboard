@@ -1,0 +1,85 @@
+# 感情エフェクト（Live2D）の設定。会話シーンのデバッグ画面（F1）の「感情エフェクト」で編集して保存する
+# End：ONCE = 1 回で消える / LOOP = 繰り返す（Loops 0 = 感情が続く間）/ HOLD = 最後で止まる（次のセリフで消える）
+# EndTime：0 ならモーションの最後のキーフレームで終わる　Size：モデルのキャンバスの高さ（ピクセル）　Speed：再生の速さの倍率
+# Emotion : 感情名 有効(1/0) しきい値 エフェクト名 …（複数書くと重ねて出す）
+
+Effect : ExclamationAppear
+Motion : ExclamationAppear
+Parts : Exclamation
+End : ONCE
+Loops : 0
+Wait : 1
+EndTime : 1.260
+OffsetX : 13.0
+OffsetY : 146.0
+Size : 373.0
+Speed : 1.00
+
+Effect : ExclamationBubble
+Motion : HeartBubble
+Parts : Exclamation Bubble
+End : HOLD
+Loops : 0
+Wait : 1
+EndTime : 0.000
+OffsetX : 0.0
+OffsetY : 143.0
+Size : 284.0
+Speed : 0.62
+
+Effect : Exclamation_1
+Motion : Exclamation_1
+Parts : Exclamation
+End : HOLD
+Loops : 0
+Wait : 0
+EndTime : 0.000
+OffsetX : 92.0
+OffsetY : 110.0
+Size : 400.0
+Speed : 1.00
+
+Effect : HeartAppear
+Motion : HeartAppear
+Parts : Heart
+End : HOLD
+Loops : 0
+Wait : 0
+EndTime : 0.000
+OffsetX : 110.0
+OffsetY : 110.0
+Size : 400.0
+Speed : 1.00
+
+Effect : HeartFly
+Motion : HeartFly
+Parts : Heart
+End : HOLD
+Loops : 0
+Wait : 1
+EndTime : 0.000
+OffsetX : 25.0
+OffsetY : 129.0
+Size : 366.0
+Speed : 0.21
+
+Effect : HeartBubble
+Motion : HeartBubble
+Parts : Heart Bubble
+End : HOLD
+Loops : 0
+Wait : 1
+EndTime : 0.000
+OffsetX : 7.0
+OffsetY : 129.0
+Size : 220.0
+Speed : 0.26
+
+Emotion : HAPPY 1 0.26 HeartBubble
+Emotion : IMPATIENCE 1 0.96 ExclamationBubble
+Emotion : SAD 1 0.52
+Emotion : ANGRY 1 0.18
+Emotion : FRUSTRATED 1 0.80
+Emotion : WORRIED 1 0.80
+Emotion : LONELY 1 0.80
+Emotion : SULKY 1 0.80

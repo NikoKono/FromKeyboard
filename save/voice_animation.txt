@@ -1,0 +1,49 @@
+Setting : NONE
+VoiceSpeed : 1.00
+Animation : Idle
+AnimSpeed : 1.00
+
+Setting : HAPPY
+VoiceSpeed : 1.16
+Animation : Idle
+AnimSpeed : 1.36
+
+Setting : IMPATIENCE
+VoiceSpeed : 1.63
+Animation : Move
+AnimSpeed : 1.97
+
+Setting : SAD
+VoiceSpeed : 0.62
+Animation : Idle
+AnimSpeed : 0.37
+
+Setting : ANGRY
+VoiceSpeed : 1.15
+Animation : Move
+AnimSpeed : 1.60
+
+Setting : FRUSTRATED
+VoiceSpeed : 0.95
+Animation : Idle
+AnimSpeed : 0.80
+
+Setting : WORRIED
+VoiceSpeed : 0.86
+Animation : Start
+AnimSpeed : 0.60
+
+Setting : LONELY
+VoiceSpeed : 0.80
+Animation : Idle
+AnimSpeed : 0.50
+
+Setting : SULKY
+VoiceSpeed : 0.90
+Animation : Idle
+AnimSpeed : 0.70
+
+AnimInterval : Happy 0.363
+AnimInterval : Idle 0.293
+AnimInterval : Move 0.243
+AnimInterval : Start 0.283

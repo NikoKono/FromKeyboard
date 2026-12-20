@@ -1,0 +1,24 @@
+SaveID : ResultBG
+PositionX : 0
+PositionY : 0
+ScaleX : 1920
+ScaleY : 1080
+
+SaveID : ResultBar
+PositionX : 386
+PositionY : 216
+ScaleX : 486
+ScaleY : 100
+
+SaveID : ResultPlayer
+PositionX : -246
+PositionY : -167
+ScaleX : 372
+ScaleY : 185
+
+SaveID : ResultClear
+PositionX : -247
+PositionY : 246
+ScaleX : 758
+ScaleY : 219
+

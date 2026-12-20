@@ -1,0 +1,31 @@
+# ============================================================
+# ゲーム中のセリフの装飾タグ {c=...,s=...}文字{/} の確認
+# タイトル → 続きから → データ 3 → セレクト → ステージ開始のセリフを撮る
+# ============================================================
+wait 180
+press DOWN
+wait 30
+press RETURN
+wait 90
+press UP
+wait 10
+press UP
+wait 10
+press DOWN
+wait 10
+press DOWN
+wait 10
+press RETURN
+wait 150
+press RETURN
+wait 30
+press RETURN
+wait 1100
+shot d1
+wait 100
+shot d2
+wait 100
+shot d3
+wait 120
+shot d4
+quit

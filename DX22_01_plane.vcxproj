@@ -1,0 +1,355 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|Win32">
+      <Configuration>Debug</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|Win32">
+      <Configuration>Release</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <VCProjectVersion>17.0</VCProjectVersion>
+    <Keyword>Win32Proj</Keyword>
+    <ProjectGuid>{ca8db578-3b6f-4c8a-a824-a60411e0fabd}</ProjectGuid>
+    <RootNamespace>DX2201plane</RootNamespace>
+    <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v143</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>MultiByte</CharacterSet>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="Shared">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <IncludePath>$(VC_IncludePath);$(WindowsSDK_IncludePath);C:\directxtk\include;$(IncludePath)</IncludePath>
+    <LibraryPath>C:\directxtk\lib\x64\Debug;$(LibraryPath)</LibraryPath>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <IncludePath>$(VC_IncludePath);$(WindowsSDK_IncludePath);C:\directxtk\include;$(IncludePath)</IncludePath>
+    <LibraryPath>C:\directxtk\lib\x64\Debug;$(LibraryPath)</LibraryPath>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>WIN32;_DEBUG;_CONSOLE;GAME_DEBUG_MODE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <AdditionalOptions>/utf-8 %(AdditionalOptions)</AdditionalOptions>
+    </ClCompile>
+    <Link>
+      <AdditionalLibraryDirectories>$(ProjectDir)assets\animation\Live2D\Core\lib\windows\x86\143;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <SubSystem>Console</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>WIN32;NDEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <AdditionalOptions>/utf-8 %(AdditionalOptions)</AdditionalOptions>
+    </ClCompile>
+    <Link>
+      <AdditionalLibraryDirectories>$(ProjectDir)assets\animation\Live2D\Core\lib\windows\x86\143;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <SubSystem>Console</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>_DEBUG;_CONSOLE;NOMINMAX;GAME_DEBUG_MODE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <RuntimeLibrary>MultiThreadedDebug</RuntimeLibrary>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <AdditionalOptions>/utf-8 %(AdditionalOptions)</AdditionalOptions>
+    </ClCompile>
+    <Link>
+      <AdditionalLibraryDirectories>$(ProjectDir)assets\animation\Live2D\Core\lib\windows\x86_64\143;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <SubSystem>Console</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>_DEBUG;_CONSOLE;NOMINMAX;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <RuntimeLibrary>MultiThreadedDebug</RuntimeLibrary>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <AdditionalOptions>/utf-8 %(AdditionalOptions)</AdditionalOptions>
+    </ClCompile>
+    <Link>
+      <AdditionalLibraryDirectories>$(ProjectDir)assets\animation\Live2D\Core\lib\windows\x86_64\143;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <SubSystem>Console</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClCompile Include="Application.cpp" />
+    <ClCompile Include="Camera.cpp" />
+    <ClCompile Include="C_AreaBackground.cpp" />
+    <ClCompile Include="C_Chip.cpp" />
+    <ClCompile Include="C_Dust.cpp" />
+    <ClCompile Include="C_DebugGraphLegend.cpp" />
+    <ClCompile Include="C_CameraShake.cpp" />
+    <ClCompile Include="C_EmotionCurve.cpp" />
+    <ClCompile Include="C_EmotionMix.cpp" />
+    <ClCompile Include="C_EmotionResidue.cpp" />
+    <ClCompile Include="C_GameDialogue.cpp" />
+    <ClCompile Include="C_EmotionEffect.cpp" />
+    <ClCompile Include="C_VoiceAnimationSettings.cpp" />
+    <ClCompile Include="C_EmotionExpressionTable.cpp" />
+    <ClCompile Include="C_ExploredBadge.cpp" />
+    <ClCompile Include="C_Frame.cpp" />
+    <ClCompile Include="C_Game.cpp" />
+    <ClCompile Include="C_StageStartConfirm.cpp" />
+    <ClCompile Include="C_StageResult.cpp" />
+    <ClCompile Include="C_StageScore.cpp" />
+    <ClCompile Include="C_Item.cpp" />
+    <ClCompile Include="C_Inventory.cpp" />
+    <ClCompile Include="C_InventoryBar.cpp" />
+    <ClCompile Include="C_ItemPresentation.cpp" />
+    <ClCompile Include="C_ItemScreenEffect.cpp" />
+    <ClCompile Include="C_ItemIcons.cpp" />
+    <ClCompile Include="C_AutoTest.cpp" />
+    <ClCompile Include="C_StageBoard.cpp" />
+    <ClCompile Include="C_StageIntro.cpp" />
+    <ClCompile Include="C_PauseMenu.cpp" />
+    <ClCompile Include="C_GameTime.cpp" />
+    <ClCompile Include="C_GameScene.cpp" />
+    <ClCompile Include="C_Key.cpp" />
+    <ClCompile Include="C_KeyManager.cpp" />
+    <ClCompile Include="C_MessageWindow.cpp" />
+    <ClCompile Include="C_OptionSystem.cpp" />
+    <ClCompile Include="C_OptionWindow.cpp" />
+    <ClCompile Include="C_Player.cpp" />
+    <ClCompile Include="C_ConversationEditor.cpp" />
+    <ClCompile Include="C_ConversationScene.cpp" />
+    <ClCompile Include="C_EditorView.cpp" />
+    <ClCompile Include="C_FrameAnimation.cpp" />
+    <ClCompile Include="C_AnimationTool.cpp" />
+    <ClCompile Include="C_Live2DModel.cpp" />
+    <ClCompile Include="C_Live2DPose.cpp" />
+    <ClCompile Include="C_ScreenTransition.cpp" />
+    <ClCompile Include="C_ResultScene.cpp" />
+    <ClCompile Include="C_SceneManager.cpp" />
+    <ClCompile Include="C_SelectManager.cpp" />
+    <ClCompile Include="C_SelectPlayer.cpp" />
+    <ClCompile Include="C_SelectScene.cpp" />
+    <ClCompile Include="C_Speaker.cpp" />
+    <ClCompile Include="C_SaveData.cpp" />
+    <ClCompile Include="C_SaveRepository.cpp" />
+    <ClCompile Include="C_StageKey.cpp" />
+    <ClCompile Include="C_StageLine.cpp" />
+    <ClCompile Include="C_TextEncodingHelper.cpp" />
+    <ClCompile Include="C_TextRenderer.cpp" />
+    <ClCompile Include="C_TitleVisitor.cpp" />
+    <ClCompile Include="C_SaveMenu.cpp" />
+    <ClCompile Include="C_SaveSelection.cpp" />
+    <ClCompile Include="C_SaveSelectionView.cpp" />
+    <ClCompile Include="C_TitleMenu.cpp" />
+    <ClCompile Include="C_InputActions.cpp" />
+    <ClCompile Include="C_TitleScene.cpp" />
+    <ClCompile Include="C_WindowTextMoves.cpp" />
+    <ClCompile Include="input.cpp" />
+    <ClCompile Include="main.cpp" />
+    <ClCompile Include="C_OptionFrame.cpp" />
+    <ClCompile Include="Renderer.cpp" />
+    <ClCompile Include="Shader.cpp" />
+    <ClCompile Include="sound.cpp" />
+    <ClCompile Include="stb_image.cpp" />
+    <ClCompile Include="system\imgui\imgui.cpp" />
+    <ClCompile Include="system\imgui\imgui_demo.cpp" />
+    <ClCompile Include="system\imgui\imgui_draw.cpp" />
+    <ClCompile Include="system\imgui\imgui_impl_dx11.cpp" />
+    <ClCompile Include="system\imgui\imgui_impl_win32.cpp" />
+    <ClCompile Include="system\imgui\imgui_tables.cpp" />
+    <ClCompile Include="system\imgui\imgui_widgets.cpp" />
+    <ClCompile Include="C_TextParser.cpp" />
+    <ClCompile Include="Texture.cpp" />
+    <ClCompile Include="Texture2D.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="Application.h" />
+    <ClInclude Include="Camera.h" />
+    <ClInclude Include="C_AreaBackground.h" />
+    <ClInclude Include="CharaEmotions.h" />
+    <ClInclude Include="C_Chip.h" />
+    <ClInclude Include="C_Dust.h" />
+    <ClInclude Include="C_DebugGraphLegend.h" />
+    <ClInclude Include="C_CameraShake.h" />
+    <ClInclude Include="C_EmotionCurve.h" />
+    <ClInclude Include="C_EmotionMix.h" />
+    <ClInclude Include="C_EmotionResidue.h" />
+    <ClInclude Include="C_GameDialogue.h" />
+    <ClInclude Include="C_EmotionEffect.h" />
+    <ClInclude Include="C_StringUtil.h" />
+    <ClInclude Include="C_VoiceAnimationSettings.h" />
+    <ClInclude Include="C_EmotionExpressionTable.h" />
+    <ClInclude Include="C_ExploredBadge.h" />
+    <ClInclude Include="C_Frame.h" />
+    <ClInclude Include="C_Game.h" />
+    <ClInclude Include="C_GameObject.h" />
+    <ClInclude Include="C_GameScene.h" />
+    <ClInclude Include="C_Key.h" />
+    <ClInclude Include="C_KeyManager.h" />
+    <ClInclude Include="C_MessageWindow.h" />
+    <ClInclude Include="C_OptionSystem.h" />
+    <ClInclude Include="C_OptionWindow.h" />
+    <ClInclude Include="C_Player.h" />
+    <ClInclude Include="C_PrologueScene.h" />
+    <ClInclude Include="C_ConversationScene.h" />
+    <ClInclude Include="C_EditorView.h" />
+    <ClInclude Include="C_ResultTalkScene.h" />
+    <ClInclude Include="C_FrameAnimation.h" />
+    <ClInclude Include="C_AnimationTool.h" />
+    <ClInclude Include="C_Live2DModel.h" />
+    <ClInclude Include="C_Live2DPose.h" />
+    <ClInclude Include="C_ScreenTransition.h" />
+    <ClInclude Include="C_ResultScene.h" />
+    <ClInclude Include="C_SaveData.h" />
+    <ClInclude Include="C_SaveRepository.h" />
+    <ClInclude Include="C_SaveSlotData.h" />
+    <ClInclude Include="C_GameTime.h" />
+    <ClInclude Include="C_PauseMenu.h" />
+    <ClInclude Include="C_StageIntro.h" />
+    <ClInclude Include="C_StageBoard.h" />
+    <ClInclude Include="C_StageScore.h" />
+    <ClInclude Include="ItemType.h" />
+    <ClInclude Include="C_Item.h" />
+    <ClInclude Include="C_Inventory.h" />
+    <ClInclude Include="C_InventoryBar.h" />
+    <ClInclude Include="C_ItemPresentation.h" />
+    <ClInclude Include="C_ItemScreenEffect.h" />
+    <ClInclude Include="C_ItemIcons.h" />
+    <ClInclude Include="C_AutoTest.h" />
+    <ClInclude Include="C_StageResult.h" />
+    <ClInclude Include="C_StageStartConfirm.h" />
+    <ClInclude Include="C_SceneManager.h" />
+    <ClInclude Include="C_SelectManager.h" />
+    <ClInclude Include="C_SelectPlayer.h" />
+    <ClInclude Include="C_SelectScene.h" />
+    <ClInclude Include="C_Speaker.h" />
+    <ClInclude Include="C_StageDataTypes.h" />
+    <ClInclude Include="C_StageKey.h" />
+    <ClInclude Include="C_StageLine.h" />
+    <ClInclude Include="C_TextChar.h" />
+    <ClInclude Include="C_TextEncodingHelper.h" />
+    <ClInclude Include="C_TextRenderer.h" />
+    <ClInclude Include="C_TitleVisitor.h" />
+    <ClInclude Include="C_SaveMenu.h" />
+    <ClInclude Include="C_SaveSelection.h" />
+    <ClInclude Include="C_SaveSelectionView.h" />
+    <ClInclude Include="C_TitleMenu.h" />
+    <ClInclude Include="C_InputActions.h" />
+    <ClInclude Include="C_TitleScene.h" />
+    <ClInclude Include="C_UVAnimator.h" />
+    <ClInclude Include="C_WindowTextMoves.h" />
+    <ClInclude Include="IndexBuffer.h" />
+    <ClInclude Include="input.h" />
+    <ClInclude Include="main.h" />
+    <ClInclude Include="Material.h" />
+    <ClInclude Include="C_OptionFrame.h" />
+    <ClInclude Include="Renderer.h" />
+    <ClInclude Include="Scene.h" />
+    <ClInclude Include="Shader.h" />
+    <ClInclude Include="sound.h" />
+    <ClInclude Include="stb_image.h" />
+    <ClInclude Include="system\imgui\imconfig.h" />
+    <ClInclude Include="system\imgui\imgui.h" />
+    <ClInclude Include="system\imgui\imgui_impl_dx11.h" />
+    <ClInclude Include="system\imgui\imgui_impl_win32.h" />
+    <ClInclude Include="system\imgui\imgui_internal.h" />
+    <ClInclude Include="system\imgui\imstb_rectpack.h" />
+    <ClInclude Include="system\imgui\imstb_textedit.h" />
+    <ClInclude Include="system\imgui\imstb_truetype.h" />
+    <ClInclude Include="C_TextParser.h" />
+    <ClInclude Include="C_TextDecoration.h" />
+    <ClInclude Include="Texture.h" />
+    <ClInclude Include="Texture2D.h" />
+    <ClInclude Include="VertexBuffer.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <FxCompile Include="shader\common.hlsl">
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release|x64'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</ExcludedFromBuild>
+    </FxCompile>
+    <FxCompile Include="shader\litTexturePS.hlsl">
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Pixel</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Pixel</ShaderType>
+    </FxCompile>
+    <FxCompile Include="shader\litTextureVS.hlsl">
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Vertex</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Vertex</ShaderType>
+    </FxCompile>
+    <FxCompile Include="shader\unlitTexturePS.hlsl">
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Pixel</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Pixel</ShaderType>
+    </FxCompile>
+    <FxCompile Include="shader\unlitTextureVS.hlsl">
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Vertex</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Vertex</ShaderType>
+    </FxCompile>
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>

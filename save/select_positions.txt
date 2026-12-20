@@ -1,0 +1,400 @@
+SaveID : stageline_0
+PositionX : -375
+PositionY : 10
+PositionZ : 0
+RotationX : 0
+RotationY : 0
+RotationZ : 1.14596
+ScaleX : 460.977
+ScaleY : 30
+
+SaveID : stageline_1
+PositionX : -160
+PositionY : 125
+PositionZ : 0
+RotationX : 0
+RotationY : 0
+RotationZ : -0.669639
+ScaleX : 306.105
+ScaleY : 30
+
+SaveID : stageline_2
+PositionX : 110
+PositionY : 85
+PositionZ : 0
+RotationX : 0
+RotationY : 0
+RotationZ : 0.351445
+ScaleX : 319.531
+ScaleY : 30
+
+SaveID : stageline_3
+PositionX : 360
+PositionY : -10
+PositionZ : 0
+RotationX : 0
+RotationY : 0
+RotationZ : -0.982794
+ScaleX : 360.555
+ScaleY : 30
+
+SaveID : stageline_4
+PositionX : 636.5
+PositionY : -78
+PositionZ : 0
+RotationX : 0
+RotationY : 0
+RotationZ : 0.43492
+ScaleX : 389.236
+ScaleY : 30
+
+SaveID : stageline_5
+PositionX : 1084.5
+PositionY : 96.5
+PositionZ : 0
+RotationX : 0
+RotationY : 0
+RotationZ : 0.328366
+ScaleX : 573.65
+ScaleY : 30
+
+SaveID : stageline_6
+PositionX : 1528.5
+PositionY : 139
+PositionZ : 0
+RotationX : 0
+RotationY : 0
+RotationZ : -0.282124
+ScaleX : 359.201
+ScaleY : 30
+
+SaveID : stageline_7
+PositionX : 1490.5
+PositionY : -46
+PositionZ : 0
+RotationX : 0
+RotationY : 0
+RotationZ : -2.57134
+ScaleX : 500.141
+ScaleY : 30
+
+SaveID : stageline_8
+PositionX : 1527
+PositionY : -180.5
+PositionZ : 0
+RotationX : 0
+RotationY : 0
+RotationZ : 0.00202429
+ScaleX : 494.001
+ScaleY : 30
+
+SaveID : stageline_9
+PositionX : 1953
+PositionY : -184
+PositionZ : 0
+RotationX : 0
+RotationY : 0
+RotationZ : -0.0223427
+ScaleX : 358.089
+ScaleY : 30
+
+SaveID : stageline_10
+PositionX : 2323.5
+PositionY : -187
+PositionZ : 0
+RotationX : 0
+RotationY : 0
+RotationZ : 0.00522188
+ScaleX : 383.005
+ScaleY : 30
+
+SaveID : stageline_11
+PositionX : 2402
+PositionY : -24
+PositionZ : 0
+RotationX : 0
+RotationY : 0
+RotationZ : 2.17986
+ScaleX : 395.034
+ScaleY : 30
+
+SaveID : stageline_12
+PositionX : 2612.5
+PositionY : 0.5
+PositionZ : 0
+RotationX : 0
+RotationY : 0
+RotationZ : -0.401903
+ScaleX : 703.018
+ScaleY : 30
+
+SaveID : stageline_13
+PositionX : 2972
+PositionY : 28
+PositionZ : 0
+RotationX : 0
+RotationY : 0
+RotationZ : 1.35598
+ScaleX : 337.763
+ScaleY : 30
+
+SaveID : stageline_14
+PositionX : 3205
+PositionY : 172.5
+PositionZ : 0
+RotationX : 0
+RotationY : 0
+RotationZ : -0.103688
+ScaleX : 396.128
+ScaleY : 30
+
+SaveID : stageline_15
+PositionX : 3596.5
+PositionY : 178.5
+PositionZ : 0
+RotationX : 0
+RotationY : 0
+RotationZ : 0.135413
+ScaleX : 392.594
+ScaleY : 30
+
+SaveID : stageline_16
+PositionX : 3719
+PositionY : 37.5
+PositionZ : 0
+RotationX : 0
+RotationY : 0
+RotationZ : -1.97677
+ScaleX : 364.638
+ScaleY : 30
+
+SaveID : stageline_17
+PositionX : 3889
+PositionY : -25
+PositionZ : 0
+RotationX : 0
+RotationY : 0
+RotationZ : 0.409372
+ScaleX : 527.595
+ScaleY : 30
+
+SaveID : stageline_18
+PositionX : 4183.5
+PositionY : -61
+PositionZ : 0
+RotationX : 0
+RotationY : 0
+RotationZ : -1.21436
+ScaleX : 300.914
+ScaleY : 30
+
+SaveID : stagekey_0
+PositionX : -470
+PositionY : -200
+PositionZ : 0
+RotationX : 0
+RotationY : 0
+RotationZ : 0
+ScaleX : 170
+ScaleY : 140
+
+SaveID : stagekey_1
+PositionX : -280
+PositionY : 220
+PositionZ : 0
+RotationX : 0
+RotationY : 0
+RotationZ : 0
+ScaleX : 170
+ScaleY : 140
+
+SaveID : stagekey_2
+PositionX : -40
+PositionY : 30
+PositionZ : 0
+RotationX : 0
+RotationY : 0
+RotationZ : 0
+ScaleX : 170
+ScaleY : 140
+
+SaveID : stagekey_3
+PositionX : 260
+PositionY : 140
+PositionZ : 0
+RotationX : 0
+RotationY : 0
+RotationZ : 0
+ScaleX : 170
+ScaleY : 140
+
+SaveID : stagekey_4
+PositionX : 460
+PositionY : -160
+PositionZ : 0
+RotationX : 0
+RotationY : 0
+RotationZ : 0
+ScaleX : 170
+ScaleY : 140
+
+SaveID : stagekey_5
+PositionX : 813
+PositionY : 4
+PositionZ : 0
+RotationX : 0
+RotationY : 0
+RotationZ : 0
+ScaleX : 170
+ScaleY : 140
+
+SaveID : stagekey_6
+PositionX : 1356
+PositionY : 189
+PositionZ : 0
+RotationX : 0
+RotationY : 0
+RotationZ : 0
+ScaleX : 170
+ScaleY : 140
+
+SaveID : stagekey_7
+PositionX : 1701
+PositionY : 89
+PositionZ : 0
+RotationX : 0
+RotationY : 0
+RotationZ : 0
+ScaleX : 170
+ScaleY : 140
+
+SaveID : stagekey_8
+PositionX : 1280
+PositionY : -181
+PositionZ : 0
+RotationX : 0
+RotationY : 0
+RotationZ : 0
+ScaleX : 170
+ScaleY : 140
+
+SaveID : stagekey_9
+PositionX : 1774
+PositionY : -180
+PositionZ : 0
+RotationX : 0
+RotationY : 0
+RotationZ : 0
+ScaleX : 170
+ScaleY : 140
+
+SaveID : stagekey_10
+PositionX : 2132
+PositionY : -188
+PositionZ : 0
+RotationX : 0
+RotationY : 0
+RotationZ : 0
+ScaleX : 170
+ScaleY : 140
+
+SaveID : stagekey_11
+PositionX : 2515
+PositionY : -186
+PositionZ : 0
+RotationX : 0
+RotationY : 0
+RotationZ : 0
+ScaleX : 170
+ScaleY : 140
+
+SaveID : stagekey_12
+PositionX : 2289
+PositionY : 138
+PositionZ : 0
+RotationX : 0
+RotationY : 0
+RotationZ : 0
+ScaleX : 170
+ScaleY : 140
+
+SaveID : stagekey_13
+PositionX : 2936
+PositionY : -137
+PositionZ : 0
+RotationX : 0
+RotationY : 0
+RotationZ : 0
+ScaleX : 170
+ScaleY : 140
+
+SaveID : stagekey_14
+PositionX : 3008
+PositionY : 193
+PositionZ : 0
+RotationX : 0
+RotationY : 0
+RotationZ : 0
+ScaleX : 170
+ScaleY : 140
+
+SaveID : stagekey_15
+PositionX : 3402
+PositionY : 152
+PositionZ : 0
+RotationX : 0
+RotationY : 0
+RotationZ : 0
+ScaleX : 170
+ScaleY : 140
+
+SaveID : stagekey_16
+PositionX : 3791
+PositionY : 205
+PositionZ : 0
+RotationX : 0
+RotationY : 0
+RotationZ : 0
+ScaleX : 170
+ScaleY : 140
+
+SaveID : stagekey_17
+PositionX : 3647
+PositionY : -130
+PositionZ : 0
+RotationX : 0
+RotationY : 0
+RotationZ : 0
+ScaleX : 170
+ScaleY : 140
+
+SaveID : stagekey_18
+PositionX : 4131
+PositionY : 80
+PositionZ : 0
+RotationX : 0
+RotationY : 0
+RotationZ : 0
+ScaleX : 170
+ScaleY : 140
+
+SaveID : stagekey_19
+PositionX : 4236
+PositionY : -202
+PositionZ : 0
+RotationX : 0
+RotationY : 0
+RotationZ : 0
+ScaleX : 170
+ScaleY : 140
+
+SaveID : player
+PositionX : 0
+PositionY : 0
+PositionZ : 0
+RotationX : 0
+RotationY : 0
+RotationZ : 0
+ScaleX : 75
+ScaleY : 75
+

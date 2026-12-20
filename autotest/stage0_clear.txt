@@ -1,0 +1,101 @@
+# ============================================================
+# タイトルから「はじめから」→ プロローグ → ステージ 0 まで進み、
+# デバッグ用の F5 でクリアしてリザルトを出す
+# 使い方：DX22_01_plane.exe --autotest autotest/stage0_clear.txt
+# ============================================================
+
+wait 180            # タイトルが出るまで待つ（約 3 秒）
+shot 01_title         # タイトルの画面を保存する
+press RETURN        # タイトルを進める
+wait 60
+press RETURN        # 「はじめから」を選ぶ
+wait 120
+log プロローグを送る
+press RETURN
+wait 24
+press RETURN
+wait 24
+press RETURN
+wait 24
+press RETURN
+wait 24
+press RETURN
+wait 24
+press RETURN
+wait 24
+press RETURN
+wait 24
+press RETURN
+wait 24
+press RETURN
+wait 24
+press RETURN
+wait 24
+press RETURN
+wait 24
+press RETURN
+wait 24
+press RETURN
+wait 24
+press RETURN
+wait 24
+press RETURN
+wait 24
+press RETURN
+wait 24
+press RETURN
+wait 24
+press RETURN
+wait 24
+press RETURN
+wait 24
+press RETURN
+wait 24
+press RETURN
+wait 24
+press RETURN
+wait 24
+press RETURN
+wait 24
+press RETURN
+wait 24
+press RETURN
+wait 24
+press RETURN
+wait 24
+press RETURN
+wait 24
+press RETURN
+wait 24
+press RETURN
+wait 24
+press RETURN
+wait 24
+press RETURN
+wait 24
+press RETURN
+wait 24
+press RETURN
+wait 24
+press RETURN
+wait 24
+press RETURN
+wait 24
+press RETURN
+wait 24
+press RETURN
+wait 24
+press RETURN
+wait 24
+press RETURN
+wait 24
+press RETURN
+wait 24
+wait 180            # ステージ 0 のスタートの演出が終わるまで待つ
+log ステージ 0 に着いたはず
+shot 02_stage0        # ステージ 0 の画面を保存する
+press F5            # デバッグ用のすぐクリア
+wait 180            # リザルトが出るまで待つ
+log リザルトが出たはず
+shot 03_result        # リザルトの画面を保存する
+quit

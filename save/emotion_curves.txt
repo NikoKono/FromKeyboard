@@ -1,0 +1,58 @@
+MoodCurve : CORE HAPPY
+Point : 0.000 0.500
+Point : 0.259 0.577
+Point : 0.756 1.000
+Point : 1.000 1.000
+
+MoodCurve : CORE IMPATIENCE
+Point : 0.000 0.282
+Point : 0.225 0.323
+Point : 0.387 0.468
+Point : 0.656 0.827
+Point : 1.000 0.862
+
+MoodCurve : CORE SAD
+Point : 0.000 0.177
+Point : 0.391 0.264
+Point : 0.691 0.450
+Point : 0.919 0.482
+Point : 1.000 0.622
+
+MoodCurve : CORE WORRIED
+Point : 0.000 0.000
+Point : 0.206 0.000
+Point : 0.316 0.109
+Point : 0.603 0.241
+Point : 0.747 0.600
+Point : 1.000 0.614
+
+MoodCurve : PLAYER HAPPY
+Point : 0.000 0.000
+Point : 0.147 0.000
+Point : 0.250 0.591
+Point : 0.631 0.882
+Point : 1.000 1.000
+
+MoodCurve : PLAYER IMPATIENCE
+Point : 0.000 0.000
+Point : 0.166 0.282
+Point : 0.234 0.609
+Point : 0.609 0.900
+Point : 1.000 1.000
+
+MoodCurve : PLAYER LONELY
+Point : 0.000 0.250
+Point : 0.500 0.500
+Point : 1.000 0.750
+
+MoodCurve : PLAYER SAD
+Point : 0.000 0.000
+Point : 1.000 1.000
+
+MoodCurve : PLAYER WORRIED
+Point : 0.000 0.168
+Point : 0.266 0.168
+Point : 0.431 0.327
+Point : 0.741 0.432
+Point : 1.000 0.750
+

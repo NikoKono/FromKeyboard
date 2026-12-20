@@ -1,0 +1,54 @@
+# Live2D のポーズ：セリフ専用（この台本だけ。番号は 0 から数えたセリフの行）
+# adjust=ID,set（固定）か add（加算）,値
+
+[LINE 2]
+motion=Happy_Jump
+speed=0.89
+adjust=ParamEyeLOpen,set,1
+adjust=ParamEyeROpen,set,1
+
+[LINE 6]
+motion=Amazed
+speed=1
+layer=ArtMesh7,hide
+layer=ArtMesh8,hide
+
+[LINE 7]
+motion=Anxiety
+speed=0.57
+adjust=ParamEyeLOpen,set,0.1
+
+[LINE 9]
+motion=Happy_Find
+speed=1
+adjust=ParamMouthForm,set,-1
+layer=ArtMesh7,hide
+layer=ArtMesh8,hide
+
+[LINE 10]
+motion=Amazed
+speed=0.37
+adjust=ParamMouthForm,set,-1
+
+[LINE 11]
+motion=Happy_Find
+speed=1
+adjust=ParamMouthForm,set,-1
+layer=ArtMesh7,hide
+layer=ArtMesh8,hide
+
+[LINE 14]
+motion=Happy_Jump
+speed=0.89
+
+[LINE 16]
+motion=Happy_Find
+speed=1
+adjust=ParamMouthForm,set,0
+layer=ArtMesh7,hide
+layer=ArtMesh8,hide
+
+[LINE 18]
+motion=Happy_Jump
+speed=0.89
+

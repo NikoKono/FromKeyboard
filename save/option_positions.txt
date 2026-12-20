@@ -1,0 +1,12 @@
+SaveID : OptionWindow
+PositionX : 0
+PositionY : 0
+ScaleX : 1044
+ScaleY : 619
+
+SaveID : OptionFrame
+PositionX : -384
+PositionY : 90
+ScaleX : 274
+ScaleY : 100
+

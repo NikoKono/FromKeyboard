@@ -1,0 +1,106 @@
+# ============================================================
+# ステージ 0 でアイテムのバーを開き、雨雲を使う（アイコンの見た目を撮影する）
+# 使う前に save/stage_data.txt のステージ 0 の ItemCounts を 1 以上にしておく
+# 使い方：DX22_01_plane.exe --autotest autotest/item_use.txt
+# ============================================================
+
+wait 180            # タイトルが出るまで待つ（約 3 秒）
+press RETURN        # タイトルを進める
+wait 60
+press RETURN        # 「はじめから」を選ぶ
+wait 120
+log プロローグを送る
+press RETURN
+wait 24
+press RETURN
+wait 24
+press RETURN
+wait 24
+press RETURN
+wait 24
+press RETURN
+wait 24
+press RETURN
+wait 24
+press RETURN
+wait 24
+press RETURN
+wait 24
+press RETURN
+wait 24
+press RETURN
+wait 24
+press RETURN
+wait 24
+press RETURN
+wait 24
+press RETURN
+wait 24
+press RETURN
+wait 24
+press RETURN
+wait 24
+press RETURN
+wait 24
+press RETURN
+wait 24
+press RETURN
+wait 24
+press RETURN
+wait 24
+press RETURN
+wait 24
+press RETURN
+wait 24
+press RETURN
+wait 24
+press RETURN
+wait 24
+press RETURN
+wait 24
+press RETURN
+wait 24
+press RETURN
+wait 24
+press RETURN
+wait 24
+press RETURN
+wait 24
+press RETURN
+wait 24
+press RETURN
+wait 24
+press RETURN
+wait 24
+press RETURN
+wait 24
+press RETURN
+wait 24
+press RETURN
+wait 24
+press RETURN
+wait 24
+press RETURN
+wait 24
+press RETURN
+wait 24
+press RETURN
+wait 24
+press RETURN
+wait 24
+press RETURN
+wait 24
+wait 180            # ステージ 0 のスタートの演出が終わるまで待つ
+log ステージ 0 に着いたはず
+press YEN           # バーを開く（スライムが吸い込まれる）
+wait 60
+shot 04_bar         # バーとアイコン
+press RIGHT         # 雨雲を選ぶ
+wait 20
+shot 05_bar_right   # カーソルが雨雲に動いた
+press RETURN        # 雨雲を使う（投げ出される → ズームイン → 見せびらかし）
+wait 80              # 戻る 0.5 秒 + ズームイン 0.6 秒（約 66 フレーム）が終わり、見せびらかしの途中
+shot 06_show_off    # 頭の上に雨雲のアイコン
+wait 120
+shot 07_after       # 演出が終わり、しょんぼりになった
+quit

@@ -1,0 +1,8 @@
+# Live2D の自動まばたきの設定（秒）
+enabled=1
+intervalMin=2
+intervalMax=5
+closeTime=0.08
+closedTime=0.05
+openTime=0.12
+doubleChance=0.15

@@ -1,0 +1,18 @@
+wait 180
+press RSHIFT
+wait 20
+shot o1_open
+press LEFT
+wait 10
+press LEFT
+wait 10
+shot o2_bgm_down
+press S
+wait 10
+press RIGHT
+wait 10
+shot o3_se_up
+press S
+wait 10
+shot o4_row3
+quit

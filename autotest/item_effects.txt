@@ -1,0 +1,142 @@
+# ============================================================
+# ステージ 0 で 雨雲 → 目覚まし → 紙吹雪 の順に使い、使った後の画面の演出を撮影する
+# 使う前に save/stage_data.txt のステージ 0 の ItemCounts を 1 1 1 にしておく
+# 使い方：DX22_01_plane.exe --autotest autotest/item_effects.txt
+# 時間の目安（1 フレーム = 1/60 秒）
+# ｜Enter から演出の終わり（ズームアウトまで）… 約 201 フレーム。そのあと画面の演出が始まる
+# ｜画面が隠れる … 雨雲は始まってから約 1.5 秒、目覚まし・紙吹雪は約 1.8 秒
+# ============================================================
+
+wait 180            # タイトルが出るまで待つ（約 3 秒）
+press RETURN        # タイトルを進める
+wait 60
+press RETURN        # 「はじめから」を選ぶ
+wait 120
+log プロローグを送る
+press RETURN
+wait 24
+press RETURN
+wait 24
+press RETURN
+wait 24
+press RETURN
+wait 24
+press RETURN
+wait 24
+press RETURN
+wait 24
+press RETURN
+wait 24
+press RETURN
+wait 24
+press RETURN
+wait 24
+press RETURN
+wait 24
+press RETURN
+wait 24
+press RETURN
+wait 24
+press RETURN
+wait 24
+press RETURN
+wait 24
+press RETURN
+wait 24
+press RETURN
+wait 24
+press RETURN
+wait 24
+press RETURN
+wait 24
+press RETURN
+wait 24
+press RETURN
+wait 24
+press RETURN
+wait 24
+press RETURN
+wait 24
+press RETURN
+wait 24
+press RETURN
+wait 24
+press RETURN
+wait 24
+press RETURN
+wait 24
+press RETURN
+wait 24
+press RETURN
+wait 24
+press RETURN
+wait 24
+press RETURN
+wait 24
+press RETURN
+wait 24
+press RETURN
+wait 24
+press RETURN
+wait 24
+press RETURN
+wait 24
+press RETURN
+wait 24
+press RETURN
+wait 24
+press RETURN
+wait 24
+press RETURN
+wait 24
+press RETURN
+wait 24
+press RETURN
+wait 24
+wait 180            # ステージ 0 のスタートの演出が終わるまで待つ
+log ステージ 0 に着いたはず
+# ---------- 雨雲（2 番目） ----------
+press YEN
+wait 60
+press RIGHT
+wait 20
+press RETURN
+wait 243            # 画面の演出が始まって約 0.7 秒（しずくが降っている）
+shot 10_rain_stream
+wait 44             # 約 1.45 秒（大きなしずくが近づいている）
+shot 11_rain_big
+wait 3              # 約 1.52 秒（画面が隠れている）
+shot 12_rain_cover
+wait 100            # 約 3.2 秒（しょんぼりの顔・画面が暗い）
+shot 13_rain_after
+wait 30
+# ---------- 目覚まし（3 番目） ----------
+press YEN
+wait 60
+press RIGHT
+wait 10
+press RIGHT
+wait 20
+press RETURN
+wait 243
+shot 20_speed_stream
+wait 44
+shot 21_speed_big
+wait 20             # 約 1.8 秒（画面が隠れている）
+shot 22_speed_cover
+wait 83
+shot 23_speed_after
+wait 30
+# ---------- 紙吹雪（1 番目） ----------
+press YEN
+wait 60
+press RETURN
+wait 243
+shot 30_confetti_stream
+wait 44
+shot 31_confetti_big
+wait 20
+shot 32_confetti_cover
+wait 83
+shot 33_confetti_after
+quit

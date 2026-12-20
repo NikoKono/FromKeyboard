@@ -1,0 +1,10 @@
+FadeIn : 0.6
+GimmickBlock : 2
+GimmickDust : 2
+GimmickBroken : 2
+GimmickChip : 2
+ToGoal : 1
+GoalHold : 0.6
+ToStart : 1
+Hop : 0.6
+GameStart : 1.6

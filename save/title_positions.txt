@@ -1,0 +1,60 @@
+SaveID : bg
+PositionX : 0
+PositionY : 0
+ScaleX : 1280
+ScaleY : 720
+ColorR : 1
+ColorG : 1
+ColorB : 1
+ColorA : 1
+
+SaveID : frame
+PositionX : -495
+PositionY : -30
+ScaleX : 200
+ScaleY : 170
+ColorR : 1
+ColorG : 1
+ColorB : 1
+ColorA : 1
+
+SaveID : folder_1
+PositionX : -490
+PositionY : -219
+ScaleX : 150
+ScaleY : 120
+ColorR : 1
+ColorG : 1
+ColorB : 1
+ColorA : 1
+
+SaveID : folder_2
+PositionX : -491
+PositionY : -11
+ScaleX : 150
+ScaleY : 120
+ColorR : 1
+ColorG : 1
+ColorB : 1
+ColorA : 1
+
+SaveID : begin
+PositionX : -490
+PositionY : -103
+ScaleX : 180
+ScaleY : 65
+ColorR : 1
+ColorG : 1
+ColorB : 1
+ColorA : 1
+
+SaveID : continue
+PositionX : -492
+PositionY : -317
+ScaleX : 180
+ScaleY : 65
+ColorR : 1
+ColorG : 1
+ColorB : 1
+ColorA : 1
+

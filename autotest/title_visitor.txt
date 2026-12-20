@@ -1,0 +1,22 @@
+# タイトルに遊びに来るキャラクターの確認
+wait 20
+shot tv_40
+wait 20
+shot tv_60
+wait 20
+shot tv_80
+wait 20
+shot tv_100
+wait 20
+shot tv_125
+wait 20
+shot tv_150
+wait 60
+shot tv_210
+wait 20
+shot tv_230
+wait 25
+shot tv_255
+wait 30
+shot tv_285
+quit

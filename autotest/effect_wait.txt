@@ -1,0 +1,23 @@
+# Live2D エフェクトの「終わるまで待つ」の確認：「あっ！」のセリフ（焦り）を、Enter を押さずに細かく撮る
+wait 180
+press RETURN
+wait 60
+press RETURN
+wait 150
+shot fw0
+press RETURN
+wait 5
+shot fw1
+wait 10
+shot fw2
+wait 15
+shot fw3
+wait 15
+shot fw4
+wait 20
+shot fw5
+wait 30
+shot fw6
+wait 60
+shot fw7
+quit

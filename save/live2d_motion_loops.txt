@@ -1,0 +1,15 @@
+# Live2D のモーションの中で、繰り返すパラメータ（書いていないパラメータは 1 回だけ再生して止まる）
+# すべての会話シーンで共通。ここに無いモーションは、目と泡だけを繰り返す
+
+[Amazed]
+loop=
+
+[Anxiety]
+loop=
+
+[Happy_Find]
+loop=ParamEyeLOpen,ParamEyeROpen,ParamMouthForm
+
+[Happy_Jump]
+loop=Bubble_L,Bubble_R
+

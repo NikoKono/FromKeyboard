@@ -1,0 +1,219 @@
+StageNum : 0
+StageKey : Z
+GoalKey : >
+BlockedKeys :
+DustLinks :
+BrokenKeys :
+ChipKeys : 
+StarBlockLimit : 5
+StarGimmickLimit : 3
+ItemCounts : 0 0 0
+
+StageNum : 1
+StageKey : +
+GoalKey : A
+BlockedKeys : Z X C V B N M < >
+DustLinks :
+BrokenKeys :
+ChipKeys : 
+StarBlockLimit : 5
+StarGimmickLimit : 3
+ItemCounts : 0 0 0
+
+StageNum : 2
+StageKey : Q
+GoalKey : >
+BlockedKeys : A Z
+DustLinks :
+BrokenKeys :
+ChipKeys : 
+StarBlockLimit : 5
+StarGimmickLimit : 3
+ItemCounts : 0 0 0
+
+StageNum : 3
+StageKey : >
+GoalKey : Q
+BlockedKeys : A S D F Z X C V B N
+DustLinks : 
+BrokenKeys : 
+ChipKeys : 
+StarBlockLimit : 5
+StarGimmickLimit : 3
+ItemCounts : 0 0 0
+
+StageNum : 4
+StageKey : Z
+GoalKey : U
+BlockedKeys : 
+DustLinks :
+BrokenKeys :
+ChipKeys : 
+StarBlockLimit : 5
+StarGimmickLimit : 3
+ItemCounts : 0 0 0
+
+StageNum : 5
+StageKey : Q
+GoalKey : +
+BlockedKeys : A
+DustLinks :
+BrokenKeys :
+ChipKeys : 
+StarBlockLimit : 5
+StarGimmickLimit : 3
+ItemCounts : 0 0 0
+
+StageNum : 6
+StageKey : >
+GoalKey : Q
+BlockedKeys : W A S L + Z <
+DustLinks : 
+BrokenKeys :
+ChipKeys : 
+StarBlockLimit : 5
+StarGimmickLimit : 3
+ItemCounts : 0 0 0
+
+StageNum : 7
+StageKey : Z
+GoalKey : `
+BlockedKeys : 
+DustLinks : Z-A Z-S X-S X-D C-D C-F V-F V-G B-G B-H N-H N-J M-J M-K S-E D-E D-R F-R F-T G-T G-Y H-Y H-U J-U J-I K-I K-O L-O L-P
+BrokenKeys :
+ChipKeys : 
+StarBlockLimit : 5
+StarGimmickLimit : 3
+ItemCounts : 0 0 0
+
+StageNum : 8
+StageKey : Z
+GoalKey : Y
+BlockedKeys : G H
+DustLinks : Z-X T-Y
+BrokenKeys :
+ChipKeys : 
+StarBlockLimit : 5
+StarGimmickLimit : 3
+ItemCounts : 0 0 0
+
+StageNum : 9
+StageKey : Z
+GoalKey : P
+BlockedKeys : 
+DustLinks : X-C D-F T-Y G-H M-< K-L
+BrokenKeys :
+ChipKeys : 
+StarBlockLimit : 5
+StarGimmickLimit : 3
+ItemCounts : 0 0 0
+
+StageNum : 10
+StageKey : Z
+GoalKey : J
+BlockedKeys :
+DustLinks : C-V F-G G-T G-Y H-Y H-U J-U J-I K-I K-O K-L
+BrokenKeys :
+ChipKeys : 
+StarBlockLimit : 5
+StarGimmickLimit : 3
+ItemCounts : 0 0 0
+
+StageNum : 11
+StageKey : Z
+GoalKey : J
+BlockedKeys :
+DustLinks : 
+BrokenKeys : G N
+ChipKeys : 
+StarBlockLimit : 5
+StarGimmickLimit : 3
+ItemCounts : 0 0 0
+
+StageNum : 12
+StageKey : R
+GoalKey : `
+BlockedKeys : D
+DustLinks : G-H
+BrokenKeys : T F N
+ChipKeys : 
+StarBlockLimit : 5
+StarGimmickLimit : 3
+ItemCounts : 0 0 0
+
+StageNum : 13
+StageKey : Z
+GoalKey : >
+BlockedKeys :
+DustLinks : V-B G-H Y-U
+BrokenKeys : G V
+ChipKeys : 
+StarBlockLimit : 5
+StarGimmickLimit : 3
+ItemCounts : 0 0 0
+
+StageNum : 14
+StageKey : <
+GoalKey : Q
+BlockedKeys :
+DustLinks : C-F V-F
+BrokenKeys : S T Y G K M
+ChipKeys : 
+StarBlockLimit : 5
+StarGimmickLimit : 3
+ItemCounts : 0 0 0
+
+StageNum : 15
+StageKey : V
+GoalKey : B
+BlockedKeys :
+DustLinks : 
+BrokenKeys : 
+ChipKeys : W X P <
+StarBlockLimit : 5
+StarGimmickLimit : 3
+ItemCounts : 0 0 0
+
+StageNum : 16
+StageKey : Q
+GoalKey : `
+BlockedKeys : A
+DustLinks : X-S X-D
+BrokenKeys :
+ChipKeys : X <
+StarBlockLimit : 5
+StarGimmickLimit : 3
+ItemCounts : 0 0 0
+
+StageNum : 17
+StageKey : E
+GoalKey : Z
+BlockedKeys :S D
+DustLinks : W-E S-D X-C
+BrokenKeys : 
+ChipKeys : V H `
+StarBlockLimit : 5
+StarGimmickLimit : 3
+ItemCounts : 0 0 0
+
+StageNum : 18
+StageKey : A
+GoalKey : >
+BlockedKeys : Z
+DustLinks : X-D C-D D-F F-R F-T K-L
+BrokenKeys : X G <
+ChipKeys : C M
+StarBlockLimit : 5
+StarGimmickLimit : 3
+ItemCounts : 0 0 0
+
+StageNum : 19
+StageKey : D
+GoalKey : Q
+BlockedKeys :X C
+DustLinks : Y-U O-P
+BrokenKeys : S F
+ChipKeys : Z J `
+StarBlockLimit : 5
+StarGimmickLimit : 3
+ItemCounts : 0 0 0
